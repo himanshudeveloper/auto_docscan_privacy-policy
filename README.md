@@ -1,0 +1,1 @@
+# auto_docscan_privacy-policy
